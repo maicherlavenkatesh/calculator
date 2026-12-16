@@ -1,0 +1,48 @@
+PROJECT TITLE: ALL-IN-ONE SMART CALCULATOR
+
+1. INTRODUCTION
+The All-in-One Smart Calculator is a Python desktop application developed using Tkinter. It combines mathematical, health, currency, measurement, financial, date and statistical calculations in one graphical interface.
+
+2. OBJECTIVE
+To provide a convenient, user-friendly application for performing different types of calculations without switching between separate tools.
+
+3. SOFTWARE REQUIREMENTS
+Python 3.8 or later, Tkinter and a desktop graphical environment. An internet connection is required for currency conversion. No third-party Python packages are required.
+
+4. MODULES
+Scientific Calculator: Arithmetic, trigonometry, logarithms, powers, roots, factorial, memory and angle modes.
+Health Calculator: BMI, BMR, calorie and body fat estimates.
+Currency Converter: Retrieves available exchange rates through the Frankfurter API.
+Unit Converter: Length, weight, volume, temperature and area.
+Finance Calculator: Percentage, GST, discount, EMI and interest.
+Date and Age Calculator: Age and date differences.
+Graph and Statistics: Function plotting, mean, median, mode, variance, standard deviation and quartiles.
+
+5. IMPORTED LIBRARIES
+Tkinter: GUI components and event handling.
+Math: Mathematical operations.
+AST and Operator: Restricted expression evaluation.
+Random: Random number generation.
+Urllib and JSON: Online currency data retrieval and parsing.
+Datetime: Date calculations.
+Statistics: Statistical calculations.
+
+6. WORKING PROCESS
+The application creates a main window and seven notebook tabs. The user selects a module, enters values and clicks the corresponding action button. The program validates input, performs the calculation and displays the result or an error message. The scientific keypad uses amber operator buttons and four equally spaced bottom action buttons.
+
+7. EXPECTED OUTPUT
+Scientific: 25 + 15 = 40
+BMI: 70 kg, 175 cm = 22.86 (Normal weight)
+Unit conversion: 1 km = 1000 m
+GST: INR 1000 + 18% GST = INR 1180
+Date difference: 2026-01-01 to 2026-01-11 = 10 days
+Statistics: Mean of 10, 20, 30 = 20
+Graph: y = x**2 produces a parabola
+Currency: Result depends on the available API reference rate.
+
+8. EXECUTION
+Open the project folder in a terminal and run:
+python Smart_Calculator_Final.py
+
+9. CONCLUSION
+The application integrates multiple calculation tools into a single Python GUI. Health results are estimates and date differences expressed in years and months are approximate. Currency conversion depends on network and API availability. Example outputs are expected results rather than recorded GUI tests.
