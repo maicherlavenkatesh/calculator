@@ -33,10 +33,10 @@ A Python desktop application that combines seven calculator modules in a single 
 
 ## How to run
 
-Save `Smart_Calculator_Final.py` in the project folder, open a terminal in that folder and run:
+Save `Calculator.py` in the project folder, open a terminal in that folder and run:
 
 ```bash
-python Smart_Calculator_Final.py
+python Calculator.py
 ```
 
 On systems where Python 3 is invoked using `python3`, use that command instead. To check Tkinter installation, run `python -m tkinter`.
